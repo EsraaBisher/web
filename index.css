@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 *{
     margin: 0;
     padding: 0;
@@ -543,3 +544,260 @@
         }
     }
 }
+
+.ppp{
+    width: 100%;
+    height: 60vh;
+    /* background-color: red; */
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    .tt{
+        width: 80%;
+        height: 100%;
+        /* background-color: yellow; */
+
+        .nn{
+            width: 90%;
+            height: 100%;
+            /* background-color: green; */
+
+            .up{
+                width: 100%;
+                height: 50%;
+                /* background-color: pink; */
+                display: flex;
+
+                .five{
+                    width: 25%;
+                    height: 90%;
+                    /* background-color: lightgreen; */
+                    padding: 1rem 1rem;
+
+                    .cc{ 
+                    font-size: 1.5rem;
+                    line-height: 1.2;
+                    margin-top: 42px;
+                    margin-bottom: 20px;
+                    font-family: Montserrat, sans-serif;
+                    font-weight: 700;
+                }
+
+                .qqq{
+                        font-size: 0.875rem;
+                        margin: 20px 0 0;
+
+                        a{
+                            color: #1948ff !important;
+                            font-weight: 600;
+                        }
+                }
+                  
+                }
+                    
+
+                    .sex{
+                        width: 25%;
+                        height: 100%;
+                        /* background-color: lightblue; */
+                        background-image: url(./pexels-mohamed-abdelsadig-3196486.jpg);
+                        background-size: cover;
+                        background-position: center;
+                    }
+                        
+
+                        .seven{
+                            width: 25%;
+                            height: 100%;
+                            /* background-color: lightcoral; */
+                            background-image: url(./pexels-laura-paredis-13517794.jpg);
+                             background-size: cover;
+                            background-position: center;
+                        }
+                        
+                          
+                            .eight{
+                                width: 25%;
+                                height: 100;
+                                /* background-color: lightseagreen; */
+                                background-image: url(./businessman-working-with-laptop-office.jpg);
+                                background-size: cover;
+                                background-position: center;
+                            }
+            }
+
+            .down{
+                width: 100%;
+                height: 50%;
+                /* background-color: purple; */
+                display: flex;
+
+                .nine{
+                    width: 25%;
+                    height: 100%;
+                    background-color: lightseagreen;
+                    background-image: url(./pexels-photo-6766628.jpeg);
+                    background-size: cover;
+                    background-position: center;
+                }
+
+                .ten{
+                    width: 25%;
+                    height: 100%;
+                    /* background-color: lightseagreen; */
+                    background-image: url(./businessman-with-hands-pockets-near-glass-building.jpg);
+                    background-size: cover;
+                    background-position: center;
+                }
+
+                .tenn{
+                    width: 25%;
+                    height: 100%;
+                    background-color: lightseagreen;
+                    background-image: url(./pexels-toms-monteiro-4107897.jpg);
+                    background-size: cover;
+                    background-position: center;
+                }
+
+                .pen{
+                    width: 25%;
+                    height: 100%;
+                    /* background-color: lightseagreen ;  */
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                   
+                    .p{
+                        width:90% ;
+                        height: 80%;
+                        padding: 30px;
+                        text-align: left;
+                        font-size: 1rem;
+                        line-height: 1.6;
+                        
+}
+                    }
+                }
+        }
+       
+    }
+}
+
+.divv{
+    width: 100%;
+    height: 70vh;
+    /* background-color: red; */
+    display: flex;
+    justify-content: flex-end;
+
+    .nice{
+        width: 80%;
+        height: 100%;
+        /* background-color: yellow; */
+        display: flex;
+        
+
+        .man{
+            width: 25%;
+            height: 85%;
+            /* background-color: green; */
+            border: 20px solid #fda802;
+            margin-top: 5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            .var{
+                width: 130%;
+                height: 60%;
+                background-color:white;
+                margin-right: -9rem;
+                 padding: 1rem 1rem;
+                 position: relative;
+                flex: 1;
+                /* max-width: 100%; */
+                transition-duration: inherit;
+
+                .phot{
+                    width: 150px;
+                    height: 150px;
+                    background-image: url(./successful-old-businessman-suit-glasses-looking-confident.jpg);
+                    background-size: cover;
+                    background-position: center;
+                    border-radius: 50%;
+                }
+
+                h1{
+                    width: 100%;
+                    height: 30%;
+                    /* background-color: yellow; */
+                    font-size: 1.6rem;
+                    line-height: 1.2;
+                    margin-top: 20px;
+                    margin-bottom: 20px;
+                    font-family: Montserrat, sans-serif;
+                    font-weight: 700;
+                 }
+            }
+            
+        }
+
+        .mann{
+            width: 60%;
+            height: 60%;
+            /* background-color: pink; */
+            margin-top: 10rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+        .mannn{
+            width: 70%;
+            height: 80%;
+            /* background-color: palevioletred; */
+            /* align-items: flex-end; */
+            padding: 2rem 2rem;
+           
+
+            .h2{
+                
+                /* width:60% ;
+                height: 20%;
+                background-color: brown; */
+
+                    width: 25%;
+                    height: 17%;
+                    background-color: aqua;
+                    display: inline-block;
+                    background-color: #1A54FF;
+                    color: white;
+                    text-decoration: none;
+                    padding: 12px 40px;
+                    border-radius: 50px;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    font-size: 0.875rem;
+                    letter-spacing: 1px;
+                    margin: -230px auto 0 0;
+             
+            }
+
+            h3{
+             padding: 2rem 2rem;
+                width: 100%;
+                height: 40%;
+                /* background-color: orange; */
+                font-size: 1.125rem;
+                font-weight: 100;
+                line-height: 1.8rem;
+              
+            }
+        }
+           
+        }
+
+    }
+}
+
+
